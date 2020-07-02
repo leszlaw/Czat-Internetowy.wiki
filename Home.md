@@ -23,7 +23,7 @@ Pull requesty i tak będziemy mergować ze squashem.
 8. Wybór JDK - najnowsze 14 np. kompilacja z Adopt lub Correto (nie Oracle-owy Hotspot!)
 
 
-## ****Notatnik na wkład do przyszłego planu praktyk****
+# ****Notatnik na wkład do przyszłego planu praktyk****
 
 1. Wdrożenie do metodyk zwinnych, Agile Manifesto,  opis wymagań w formie user stories
 
@@ -34,7 +34,7 @@ Pull requesty i tak będziemy mergować ze squashem.
 3. Start projektu z wykorzystaniem Spring Initializr
 
 
-### **Miejsce na linki do materiałów**
+# **Miejsce na linki do materiałów**
 
 Praktyczne przykłady, tutoriale
 
