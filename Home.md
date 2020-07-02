@@ -43,6 +43,7 @@ Praktyczne przykłady, tutoriale
 Dobre praktyki:
 
 - https://www.merixstudio.com/blog/best-practices-rest-api-development/
+- https://chris.beams.io/posts/git-commit/  - w szczególności pkt-y 1 - 6 (odnośnie pkt 7 - w naszym przypadku nie musimy się rozpisywać w body)
 
 
 Biblioteki:
